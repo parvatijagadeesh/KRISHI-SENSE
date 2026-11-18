@@ -76,7 +76,7 @@ KRISHI-SENSE/
 
 ## 👩‍💻 Developer
 
-Parvati H
+Parvati Jagadeesh Hiremath
 
 ---
 
