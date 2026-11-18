@@ -81,3 +81,14 @@ Parvati Jagadeesh Hiremath
 ---
 
 **KRISHI SENSE – Making Agricultural Insights More Accessible.** 🌱
+
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Location Search
+![Location Search](screenshots/location-search.png)
+
+### Environmental Results
+![Results](screenshots/results.png)
