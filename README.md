@@ -84,11 +84,17 @@ Parvati Jagadeesh Hiremath
 
 ## 📸 Project Screenshots
 
-### Homepage
-![Homepage](screenshots/homepage.png)
+### Screenshot 1
+![Screenshot 1](Screenshot%202026-11-18%20150111.png)
 
-### Location Search
-![Location Search](screenshots/location-search.png)
+### Screenshot 2
+![Screenshot 2](Screenshot%202026-11-18%20150139.png)
 
-### Environmental Results
-![Results](screenshots/results.png)
+### Screenshot 3
+![Screenshot 3](Screenshot%202026-11-18%20150157.png)
+
+### Screenshot 4
+![Screenshot 4](Screenshot%202026-11-18%20150224.png)
+
+### Screenshot 5
+![Screenshot 5](Screenshot%202026-11-18%20150239.png)
