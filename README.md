@@ -77,6 +77,7 @@ KRISHI-SENSE/
 👩‍💻 Developer
 
 Parvati Jagadeesh Hiremath
+Vinayak Khanagoudar
 
 KRISHI SENSE – Making Agricultural Insights More Accessible 🌱
 
